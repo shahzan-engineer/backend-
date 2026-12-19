@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "starting the journey of production level challenge of 365",
+  "keywords": [
+    "javaScript",
+    "backend",
+    "BACKEND"
+  ],
+  "license": "ISC",
+  "author": "Shahzan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
