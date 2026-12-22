@@ -1,4 +1,6 @@
 import mongoose, { Schema } from "mongoose"
+import jwt from "jsonwebtoken";
+import bcrypt from "bcrypt"
 
 const userSchema = new Schema({
 
@@ -46,7 +48,7 @@ const userSchema = new Schema({
     },
 
     password: {
-       
+
         type: String,
         required: [true, "Password is required"]
 
@@ -54,14 +56,14 @@ const userSchema = new Schema({
 
     },
     coverImage: {
-      
+
         type: String
     }
 
     ,
 
     refreshtoken: {
-       
+
         type: String
     },
 
@@ -71,6 +73,7 @@ const userSchema = new Schema({
 }, {
     timestamps: true
 })
+
 
 
 export const User = mongoose.model("User", userSchema)
