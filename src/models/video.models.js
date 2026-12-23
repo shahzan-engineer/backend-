@@ -7,9 +7,10 @@ const VideoSchema = new Schema(
 
 
         videoFile : {
+           
             type : String , //cloud se url le lenge
             required : true ,
-            unique : true
+           
         } ,
       
         thumbnail : {
@@ -22,7 +23,7 @@ const VideoSchema = new Schema(
         owner : {
             type : Schema.Types.ObjectId ,
             ref : "User" ,
-            required : true
+             
         } , 
 
         title : {
@@ -45,7 +46,6 @@ const VideoSchema = new Schema(
         views : {
 
             type :Number , 
-            required : true ,
             default : 0
 
         },
@@ -64,5 +64,7 @@ const VideoSchema = new Schema(
     }
  )
 
+
+ VideoSchema.plugin(mongooseAggregatePaginate)
 
 export const Video = mongoose.model("Video" , VideoSchema)
