@@ -14,23 +14,3 @@ const asyncHandler = (requestHandler) => {
 export {asyncHandler}
 
 
-
-// const asyncHandler = (fn) => async (res , req , next) =>  {
-  
-//     try {
-
-
-//         await fn (req , res , next)
-
-
-        
-//     } catch (error) {
-        
-//         res.status (error.code || 402).json({
-//             succes : false , 
-//             message : error.message
-//         })
-   
-   
-//     }
-// }

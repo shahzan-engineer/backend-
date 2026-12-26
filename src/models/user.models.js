@@ -94,9 +94,9 @@ userSchema.methods.generateAccessToken  =  function(){
  
     return jwt.sign({
 
-        _id  = this._id  ,
+        _id  : this._id  ,
         email : this.emmail , 
-        username : this.username ,
+        userName : this.username ,
         fullName : this.fullname ,
 
 
@@ -115,7 +115,7 @@ userSchema.methods.generateRefreshToken  = async function(){
     
     return jwt.sign({
 
-        _id  = this._id  ,
+        _id  : this._id  ,
        
     },
 
@@ -126,4 +126,6 @@ userSchema.methods.generateRefreshToken  = async function(){
 )
 }
 
-export const User = mongoose.model("User", userSchema)
+ const User = mongoose.model("User", userSchema)
+
+ export {User}
